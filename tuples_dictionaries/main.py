@@ -1,5 +1,8 @@
 """Practice working with tuples and dictionaries"""
 
+# We'll use this later for a third example
+from collections import Counter
+
 # Prompt: Imagine you have a list of incoming network events
 # They're represented as (endpoint, status_code) tuples
 
@@ -53,6 +56,17 @@ def cooler_event_loop(events):
     return error_counts
 
 
+def counter_event_loop(event):
+    # In this one, let's use the counter function
+    # from the standard python library
+
+    error_counts = Counter(
+        endpoint for endpoint, status_code in events if status_code >= 400
+    )
+
+    return error_counts
+
+
 def main():
 
     print("Here are the error counts: ")
@@ -61,6 +75,10 @@ def main():
 
     print("Here's a cooler way to get it: ")
     error_counts = cooler_event_loop(events)
+    print(f"{error_counts}\n")
+
+    print("Here are the error counts using the python standard-library Counter: ")
+    error_counts = counter_event_loop(events)
     print(error_counts)
 
 

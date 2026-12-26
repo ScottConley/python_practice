@@ -1,0 +1,22 @@
+# Python files
+
+.venv
+__pycache__
+.pytest_cache/
+.ruff_cache/
+*.pyc
+
+# OS Metadata
+
+Thumbs.db
+.DS_Store
+
+# Swap files
+
+*.swp
+*.swo
+*~
+
+# Secrets and locals
+
+.env
