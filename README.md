@@ -28,7 +28,7 @@ Each directory contains standalone Python scripts using only the Python standard
 
 ```bash
 # Clone the repository
-git clone https://github.com
+git clone https://github.com/ScottConley/python_practice.git
 cd python_practice
 
 # Run an exercise
