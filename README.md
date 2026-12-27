@@ -1,6 +1,6 @@
 # Python Practice (`python_practice`)
 
-A collection of focused Python exercises built from scratch to demystify "Pythonic" syntax and build strong fundamentals ahead of the Data Science portion of the **9S100 ADA** course.
+A collection of focused Python exercises built from scratch to demystify "Pythonic" syntax and build strong fundamentals .
 
 ## Philosophy
 
