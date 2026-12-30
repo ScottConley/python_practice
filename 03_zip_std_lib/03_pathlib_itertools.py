@@ -12,15 +12,15 @@ import itertools
 def explicit(raw_filenames: list[str], batches: list[list[int]]) -> None:
     """Filter CSV paths and slice flattened batches using basic strings and loops."""
     print("<-----Explicit----->")
-    # TODO: 1. Filter for '.csv' files in raw_filenames, build full paths under
+    # DONE: 1. Filter for '.csv' files in raw_filenames, build full paths under
     #          'data/raw', and print the filename (without extension) and full path.
     for filename in raw_filenames:
         if filename[-4:] == ".csv":
             # I use 'stem' here because that's
-            # the temrinology that pathlib uses
+            # the terminology that pathlib uses
             stem = "data/raw/" + filename[:-4]
             print(stem)
-    # TODO: 2. Flatten batches into a single list using nested loops, then
+    # DONE: 2. Flatten batches into a single list using nested loops, then
     #          slice and print the first 4 sample IDs.
     flat_batches = []
     for batch in batches:
@@ -40,7 +40,7 @@ def explicit(raw_filenames: list[str], batches: list[list[int]]) -> None:
 def pythonic(raw_filenames: list[str], batches: list[list[int]]) -> None:
     """Refactor using pathlib.Path, itertools.chain(), and itertools.islice()."""
     print("<-----Pythonic----->")
-    # TODO: Refactor steps 1 and 2 here
+    # DONE: Refactor steps 1 and 2 here
 
     # Let's set our base directory using Path
     base_dir = Path("data/raw")
