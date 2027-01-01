@@ -32,9 +32,16 @@ def explicit(raw_filenames: list[str], batches: list[list[int]]) -> None:
     # for the slice! IE for [0:-1:] you don't need the last colon!
     print(flat_batches[:4])
 
+    # A slightly more optimized way of the above flat_batches loop
+    flat_batches_extend = []
+    for batch in batches:
+        flat_batches_extend.extend(batch)
+
+    print(f"Batch list made with extend: {flat_batches_extend}")
+
     # Just for fun: let's demonstrate that you can do NESTED list comprehension
     flat_batches = [ele for batch in batches for ele in batch]
-    print(flat_batches)
+    print(f"Batch list made with list comprehension: {flat_batches}")
 
 
 def pythonic(raw_filenames: list[str], batches: list[list[int]]) -> None:
